@@ -10,4 +10,16 @@ Requires the Joystick Library code by Matthew Heironimus, available here: https:
 
 Root Source:  https://www.instructables.com/id/Arduino-LeonardoMicro-as-Game-ControllerJoystick/
 
+## Pin Layout
+* PIN 6   - Joystick Button
+* PIN A0  - X axis
+* PIN A1  - Y axis
+* PIN GND - Joystick Ground
+
+Comment or Uncomment the source code depending on the one you choose
+* PIN 3.5 - 3.5V Joystick Power
+(or)
+* PIN 5   - 5.0V Joystick Power
+
 ## Setup
+Descriptions available in source code.
