@@ -22,4 +22,4 @@ Comment or Uncomment the source code depending on the one you choose
 * PIN 5   - 5.0V Joystick Power
 
 ## Setup
-Descriptions available in source code.
+Descriptions available in source code.  It's a mess but its accurate.  Message me if you can't figure it out.
